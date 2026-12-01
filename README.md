@@ -46,7 +46,6 @@
 
 ### Mobile Development
 - Flutter
-- Dart
 
 ### AI & Data
 - Machine Learning
@@ -92,29 +91,6 @@ A digital forensics and cybersecurity project focused on secure investigation wo
 Building intelligent applications using Retrieval-Augmented Generation (RAG), LLMs, and modern AI tools.
 
 ---
-
-
-
-## 💡 Fun Facts
-
-☕ Powered by coffee and curiosity.
-
-🐛 Every bug is just another opportunity to learn.
-
-💭 "The best way to predict the future is to build it."
-
----
-
-## 🎯 2026 Goals
-
-- Build impactful AI applications
-- Contribute to Open Source
-- Master Full-Stack Development
-- Deep dive into Cybersecurity
-- Secure an amazing Software/AI Internship
-
----
-
 ## 🤝 Let's Connect
 
 📧 **Email:** vbharini5@gmail.com
