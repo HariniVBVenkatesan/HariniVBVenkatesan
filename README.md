@@ -76,20 +76,6 @@
 - Cloud Computing
 - System Design
 - Backend Architecture
-
----
-
-## 🚀 Featured Projects
-
-### 👁️ TrinetraAI
-AI-powered misinformation detection assistant built during the Google GenAI Exchange Hackathon.
-
-### 🔐 ForenLock
-A digital forensics and cybersecurity project focused on secure investigation workflows.
-
-### 🤖 GenAI Projects
-Building intelligent applications using Retrieval-Augmented Generation (RAG), LLMs, and modern AI tools.
-
 ---
 ## 🤝 Let's Connect
 
